@@ -176,6 +176,7 @@
         tree-sitter-css
         tree-sitter-csv
         tree-sitter-cuda
+        tree-sitter-cypher
         tree-sitter-d
         tree-sitter-dart
         tree-sitter-devicetree
@@ -224,6 +225,7 @@
         tree-sitter-json
         tree-sitter-jsonnet
         tree-sitter-julia
+        tree-sitter-just
         tree-sitter-kconfig
         tree-sitter-kdl
         tree-sitter-kotlin
@@ -254,6 +256,7 @@
         tree-sitter-perl
         tree-sitter-pgn
         tree-sitter-php
+        tree-sitter-phpdoc
         tree-sitter-plantuml
         tree-sitter-po
         tree-sitter-pony
@@ -293,12 +296,14 @@
         tree-sitter-svelte
         tree-sitter-sway
         tree-sitter-swift
+        tree-sitter-systemverilog
         tree-sitter-tablegen
         tree-sitter-tcl
         tree-sitter-test
         tree-sitter-thrift
         tree-sitter-tlaplus
         tree-sitter-toml
+        tree-sitter-turtle
         tree-sitter-twig
         tree-sitter-typescript
         tree-sitter-typst
