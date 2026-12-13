@@ -106,6 +106,7 @@
   (list squashfs-tools dosfstools
         cryptsetup
         cifs-utils
+        sshfs
         usbutils))
 
 (define %wm-packages
