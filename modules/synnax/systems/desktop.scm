@@ -131,6 +131,15 @@ is turned into
                      'ext4))
               (type "ext4"))
             (file-system
+             (mount-point "/gnu/store")
+             (device
+              (file-system-label "guix-store"))
+             (type "ext4")
+             (mount? #t)
+             (check? #t)
+             (needed-for-boot? #t)
+             (mount-may-fail? #f))
+            (file-system
               (mount-point "/mnt/games")
               (device
                (uuid "827da19a-aabc-436e-ace4-c6ceed053adc"
