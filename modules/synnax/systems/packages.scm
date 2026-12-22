@@ -1,13 +1,13 @@
 (define-module (synnax systems packages)
   #:use-module (gnu)
   #:use-module (guix)
+  #:use-module (gnu packages books)
   #:use-module (gnu packages dictionaries)
   #:use-module (gnu packages linux)
   #:use-module (gnu packages vpn)
   #:use-module (gnu packages window-management)
   #:use-module (nongnu packages mozilla)
   #:use-module (nongnu packages messaging) ;; zoom, element-desktop
-  #:use-module (nongnu packages emacs) ;; clhs
   #:use-module (nongnu packages productivity) ;; zotero
   #:use-module (synnax packages scripts)
   #:export (%nonguix-packages
@@ -405,7 +405,7 @@
   (list avr-toolchain))
 
 (define %documentation-packages
-  (list clhs ;; Common Lisp HyperSpec, with Emacs mode
+  (list book-metaspec ;; Common Lisp Spec, but with Info
         gnu-c-manual ;; The GNU manual for their C implementation
         linux-libre-documentation ;; Read with `info linux'
         (list cmake "doc")))
