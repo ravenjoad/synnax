@@ -45,6 +45,11 @@
                           (preshared-key "/etc/wireguard/avocato-lilcato.psk")
                           (allowed-ips '("10.0.0.3/32")))
                         (wireguard-peer
+                         (name "pixel")
+                         (public-key "JEKrdV7YlntNCUoBTNGvphubKCQp1UuzpMXS4S/rn0U=")
+                         (preshared-key "/etc/wireguard/lilcato-pixel.psk")
+                         (allowed-ips '("10.0.0.5/32")))
+                        (wireguard-peer
                           (name "korphus")
                           (public-key "4NRyR06AiYgtFpmqOcNrGtTZNBUfKLQB7wan6EKlJyc=")
                           (preshared-key "/etc/wireguard/lilcato-router.psk")

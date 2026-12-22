@@ -249,7 +249,12 @@ By default, age defaults to 1 year."
                           (name "lilcato")
                           (public-key "IeIt1/VHdoq7sbJlpaRnGM4bSOxyJkDUZ9su+wti1Ho=")
                           (preshared-key "/etc/wireguard/lilcato-website.psk")
-                          (allowed-ips '("10.0.0.4/32")))))))
+                          (allowed-ips '("10.0.0.4/32")))
+                        (wireguard-peer
+                         (name "pixel")
+                         (public-key "JEKrdV7YlntNCUoBTNGvphubKCQp1UuzpMXS4S/rn0U=")
+                         (preshared-key "/etc/wireguard/pixel-website.psk")
+                         (allowed-ips '("10.0.0.5/32")))))))
            (service git-daemon-service-type ;; Allow cloning repos with git://
                     (git-daemon-configuration
                       (export-all? #f)
