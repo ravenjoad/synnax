@@ -382,7 +382,7 @@
         gdb
         perl ;; For magit to work correctly (Rebase, commit-ammend, etc.)
         cscope
-        git
+        git git-filter-repo
         poke ;; Interactive editor for binary files
         radare2 ;; Reverse engineering tools (good for diff of assembly)
         direnv
